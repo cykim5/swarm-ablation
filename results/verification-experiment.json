@@ -1,0 +1,333 @@
+{
+  "backend": "rules",
+  "repeats": 20,
+  "runs": [
+    {
+      "ranking": "before the fix",
+      "file": "results/tables/target_scores_phase3.csv",
+      "mode": "single-pass",
+      "workers": 1,
+      "seconds": 0.030955958005506545,
+      "findings": [
+        {
+          "agent": "layer-balance",
+          "severity": "critical",
+          "claim": "the top 20 is missing the dependency layer far more often than the ranked population is",
+          "evidence": "0 of the top 20 carry dependency, against 59.0 percent of the ranked population, p=1.81e-08",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "layer_depletion"
+          ]
+        },
+        {
+          "agent": "layer-balance",
+          "severity": "critical",
+          "claim": "the top 20 is missing the malignant_share layer far more often than the ranked population is",
+          "evidence": "1 of the top 20 carry malignant_share, against 46.3 percent of the ranked population, p=7.26e-05",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "layer_depletion"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "EGFR is an approved target in this disease and sits at the 81.7th percentile",
+          "evidence": "rank 5182 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "KRAS is an approved target in this disease and sits at the 85.5th percentile",
+          "evidence": "rank 4104 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "CD274 is an approved target in this disease and sits at the 65.8th percentile",
+          "evidence": "rank 9694 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        }
+      ]
+    },
+    {
+      "ranking": "before the fix",
+      "file": "results/tables/target_scores_phase3.csv",
+      "mode": "decomposed",
+      "workers": 4,
+      "seconds": 0.03416149999247864,
+      "findings": [
+        {
+          "agent": "layer-balance",
+          "severity": "critical",
+          "claim": "the top 20 is missing the dependency layer far more often than the ranked population is",
+          "evidence": "0 of the top 20 carry dependency, against 59.0 percent of the ranked population, p=1.81e-08",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "layer_depletion"
+          ]
+        },
+        {
+          "agent": "layer-balance",
+          "severity": "critical",
+          "claim": "the top 20 is missing the malignant_share layer far more often than the ranked population is",
+          "evidence": "1 of the top 20 carry malignant_share, against 46.3 percent of the ranked population, p=7.26e-05",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "layer_depletion"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "EGFR is an approved target in this disease and sits at the 81.7th percentile",
+          "evidence": "rank 5182 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "KRAS is an approved target in this disease and sits at the 85.5th percentile",
+          "evidence": "rank 4104 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "CD274 is an approved target in this disease and sits at the 65.8th percentile",
+          "evidence": "rank 9694 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        },
+        {
+          "agent": "cross-check",
+          "severity": "critical",
+          "claim": "two independent checks fail together, which points at one cause in how the score is built rather than at the data",
+          "evidence": "the top of the list is depleted of dependency, malignant_share, and the known targets CD274, EGFR, KRAS rank far below where established biology puts them; a score that lets a gene rank without a layer will rank genes that lack it above genes that have it",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "layer_depletion",
+            "answer_key_position"
+          ]
+        }
+      ]
+    },
+    {
+      "ranking": "before the fix",
+      "file": "results/tables/target_scores_phase3.csv",
+      "mode": "flat-parallel",
+      "workers": 12,
+      "seconds": 0.03312779194675386,
+      "findings": [
+        {
+          "agent": "layer-balance",
+          "severity": "critical",
+          "claim": "the top 20 is missing the dependency layer far more often than the ranked population is",
+          "evidence": "0 of the top 20 carry dependency, against 59.0 percent of the ranked population, p=1.81e-08",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "layer_depletion"
+          ]
+        },
+        {
+          "agent": "layer-balance",
+          "severity": "critical",
+          "claim": "the top 20 is missing the malignant_share layer far more often than the ranked population is",
+          "evidence": "1 of the top 20 carry malignant_share, against 46.3 percent of the ranked population, p=7.26e-05",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "layer_depletion"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "EGFR is an approved target in this disease and sits at the 81.7th percentile",
+          "evidence": "rank 5182 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "KRAS is an approved target in this disease and sits at the 85.5th percentile",
+          "evidence": "rank 4104 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        },
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "CD274 is an approved target in this disease and sits at the 65.8th percentile",
+          "evidence": "rank 9694 of 28328",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        },
+        {
+          "agent": "cross-check",
+          "severity": "critical",
+          "claim": "two independent checks fail together, which points at one cause in how the score is built rather than at the data",
+          "evidence": "the top of the list is depleted of dependency, malignant_share, and the known targets CD274, EGFR, KRAS rank far below where established biology puts them; a score that lets a gene rank without a layer will rank genes that lack it above genes that have it",
+          "where": "results/tables/target_scores_phase3.csv",
+          "tools_used": [
+            "layer_depletion",
+            "answer_key_position"
+          ]
+        }
+      ]
+    },
+    {
+      "ranking": "after the fix",
+      "file": "results/tables/target_scores_phase3_corrected.csv",
+      "mode": "single-pass",
+      "workers": 1,
+      "seconds": 0.023022041015792638,
+      "findings": [
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "CD274 is an approved target in this disease and sits at the 72.1th percentile",
+          "evidence": "rank 4656 of 16711",
+          "where": "results/tables/target_scores_phase3_corrected.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        }
+      ]
+    },
+    {
+      "ranking": "after the fix",
+      "file": "results/tables/target_scores_phase3_corrected.csv",
+      "mode": "decomposed",
+      "workers": 4,
+      "seconds": 0.02455287496559322,
+      "findings": [
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "CD274 is an approved target in this disease and sits at the 72.1th percentile",
+          "evidence": "rank 4656 of 16711",
+          "where": "results/tables/target_scores_phase3_corrected.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        }
+      ]
+    },
+    {
+      "ranking": "after the fix",
+      "file": "results/tables/target_scores_phase3_corrected.csv",
+      "mode": "flat-parallel",
+      "workers": 12,
+      "seconds": 0.023839415982365608,
+      "findings": [
+        {
+          "agent": "controls",
+          "severity": "critical",
+          "claim": "CD274 is an approved target in this disease and sits at the 72.1th percentile",
+          "evidence": "rank 4656 of 16711",
+          "where": "results/tables/target_scores_phase3_corrected.csv",
+          "tools_used": [
+            "answer_key_position"
+          ]
+        }
+      ]
+    }
+  ],
+  "detection": {
+    "critical_before": 6,
+    "critical_after": 1,
+    "surviving_after": [
+      "CD274 is an approved target in this disease and sits at the 72.1th percentile"
+    ]
+  },
+  "only_in_decomposed": [
+    "two independent checks fail together, which points at one cause in how the score is built rather than at the data"
+  ],
+  "work_balance": {
+    "per_agent": {
+      "layer-balance": 5,
+      "controls": 4,
+      "card-fidelity": 0
+    },
+    "sequential": 9,
+    "busiest_specialist": 5,
+    "agent_level_ceiling": 1.8,
+    "judgment_level_ceiling": 9.0
+  },
+  "latency_sweep": [
+    {
+      "per_check_ms": 0,
+      "single_pass_s": 0.031512207991909236,
+      "decomposed_s": 0.03453512501437217,
+      "flat_parallel_s": 0.033202582970261574,
+      "agent_level_speedup": 0.9124683341610921,
+      "judgment_level_speedup": 0.9490890519009816
+    },
+    {
+      "per_check_ms": 1,
+      "single_pass_s": 0.046646540984511375,
+      "decomposed_s": 0.03480808297172189,
+      "flat_parallel_s": 0.03520550002576783,
+      "agent_level_speedup": 1.340106578762383,
+      "judgment_level_speedup": 1.3249787945170368
+    },
+    {
+      "per_check_ms": 10,
+      "single_pass_s": 0.14637004100950435,
+      "decomposed_s": 0.06857766699977219,
+      "flat_parallel_s": 0.04426479199901223,
+      "agent_level_speedup": 2.1343689194033177,
+      "judgment_level_speedup": 3.306692167733909
+    },
+    {
+      "per_check_ms": 50,
+      "single_pass_s": 0.5232671669800766,
+      "decomposed_s": 0.291301375022158,
+      "flat_parallel_s": 0.07523133303038776,
+      "agent_level_speedup": 1.7963086063025755,
+      "judgment_level_speedup": 6.955441913660048
+    },
+    {
+      "per_check_ms": 100,
+      "single_pass_s": 0.9827639170107432,
+      "decomposed_s": 0.5428106249892153,
+      "flat_parallel_s": 0.14217112498590723,
+      "agent_level_speedup": 1.8105097280110702,
+      "judgment_level_speedup": 6.912542312007168
+    },
+    {
+      "per_check_ms": 500,
+      "single_pass_s": 4.580785917001776,
+      "decomposed_s": 2.5459801249671727,
+      "flat_parallel_s": 0.5429114999715239,
+      "agent_level_speedup": 1.7992229680350862,
+      "judgment_level_speedup": 8.437444992861714
+    }
+  ]
+}
